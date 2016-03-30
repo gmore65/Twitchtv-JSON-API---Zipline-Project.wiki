@@ -1,5 +1,8 @@
 Welcome to the Twitchtv-JSON-API---Zipline-Project wiki!
 
+Addons to put on codepen:
+CodePen.io overrides the Window.open() function, so if you want to open windows using jQuery, you will need to target invisible anchor elements like this one: <a target='_blank'>.
+
 HTML
 <html>
 

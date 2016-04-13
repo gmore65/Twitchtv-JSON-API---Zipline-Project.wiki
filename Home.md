@@ -38,62 +38,70 @@ need to target invisible anchor elements like this one:
 **CSS**
 
 
-* {margin: 0; padding: 0;}
-html{
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
   background: url(http://previews.123rf.com/images/nightblossom66/nightblossom661403/nightblossom66140300001/26903984-Vector-background-with-a-video-game-theme-NOT-a-pattern-Stock-Vector.jpg);
 }
-body{
+
+body {
   background-color: #66ff00;
 }
-li{
+
+li {
   overflow: auto;
 }
-li img{
+
+li img {
   float: left;
   width: 50px;
   height: auto;
   margin: 0 10px 0px 0;
 }
-.right{
+
+.right {
   text-align: right;
   background-position: right, center;
 }
-.center{
+
+.center {
   text-align: center;
 }
-.left{
+
+.left {
   text-align: left;
 }
+
 .nova {
   color: white;
   font-family: 'Nova Square', cursive;
   font-size: 400%;
-text-shadow: 5px 5px 5px #9900ff, 0 0 5px #9900ff;} 
+  text-shadow: 5px 5px 5px #9900ff, 0 0 5px #9900ff;
+}
 
-.noStream{
+.noStream {
   background-color: #ccffff;
 }
+
 button {
   width: 12px;
   text-align: left;
   overflow: hidden;
   white-space: nowrap;
-  
 }
-#buttonUser{
+
+ #buttonUser {
   text-align: right;
   padding: 0px;
 }
 
-
-  
-
-
-.icons{
-  display: inline-block; 
+.icons {
+  display: inline-block;
   text-align: left;
   color: blue;
-
 }
 
 .red {
@@ -103,6 +111,7 @@ button {
 .green {
   color: green
 }
+
 
 **JS/JQUERY**
 
